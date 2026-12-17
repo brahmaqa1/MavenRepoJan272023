@@ -47,7 +47,7 @@ public class LoginTC01 // use inheritance
 		// Verify Home page is dispalyed or not
 		HomePage  hPage =  new HomePage(driver);
 		hPage.isProfileImageDisplayed();
-		
+		// added comments to check in git repo
 		
 		
 
