@@ -1,0 +1,13 @@
+#maven
+target/
+
+# IntelliJ
+.idea/
+*.iml
+
+
+
+# Test reports
+test-output/
+allure-results/
+allure-report/
